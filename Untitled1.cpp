@@ -2,6 +2,7 @@
 using namespace std;
 int main()
 {
+	//get student name and marks
  	string Name;
  	float marks;
  	for(int i=0;i<5;i++)
